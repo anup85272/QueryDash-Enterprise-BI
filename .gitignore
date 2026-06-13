@@ -1,0 +1,19 @@
+# Local Environment System Variables (Crucial)
+.env
+
+# Python Virtual Environment
+env/
+venv/
+ENV/
+
+# Local Relational Database Storage
+*.db
+
+# Python caching directories
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Operating System junk files
+.DS_Store
+Thumbs.db
